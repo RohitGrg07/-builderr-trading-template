@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T19:16:34Z",
+  "generated_at_utc": "2026-12-25T23:49:09Z",
   "as_of_market_date": "2026-12-24",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
@@ -51,13 +51,13 @@
       "equity": 91274.92,
       "pnl": -8725.08,
       "ret": -0.0873,
-      "trades": 13
+      "trades": 14
     },
     {
       "name": "harsimran",
       "label": "round 1 \u00b7 entrant",
-      "equity": 87943.49,
-      "pnl": -12056.51,
+      "equity": 87943.48,
+      "pnl": -12056.52,
       "ret": -0.1206,
       "trades": 337
     },
@@ -72,8 +72,8 @@
     {
       "name": "shyam",
       "label": "round 1 \u00b7 entrant",
-      "equity": 81455.45,
-      "pnl": -18544.55,
+      "equity": 81455.46,
+      "pnl": -18544.54,
       "ret": -0.1854,
       "trades": 90
     },
