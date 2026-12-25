@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T19:28:58Z",
+  "generated_at_utc": "2026-12-25T00:01:35Z",
   "as_of_market_date": "2026-12-24",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
@@ -88,8 +88,8 @@
     {
       "name": "mohit",
       "label": "round 1 \u00b7 entrant",
-      "equity": 72754.16,
-      "pnl": -27245.84,
+      "equity": 72754.17,
+      "pnl": -27245.83,
       "ret": -0.2725,
       "trades": 160
     },
