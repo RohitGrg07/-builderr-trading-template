@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T20:44:06Z",
+  "generated_at_utc": "2027-01-02T01:53:40Z",
   "as_of_market_date": "2026-12-31",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
@@ -24,24 +24,24 @@
     {
       "name": "opu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 92972.49,
-      "pnl": -7027.51,
+      "equity": 92972.48,
+      "pnl": -7027.52,
       "ret": -0.0703,
       "trades": 57
     },
     {
       "name": "drawdown-momentum",
       "label": "house \u00b7 the bar to beat",
-      "equity": 92962.51,
-      "pnl": -7037.49,
+      "equity": 92962.5,
+      "pnl": -7037.5,
       "ret": -0.0704,
       "trades": 139
     },
     {
       "name": "dual-momentum-rotation",
       "label": "house \u00b7 all-weather",
-      "equity": 91923.51,
-      "pnl": -8076.49,
+      "equity": 91923.52,
+      "pnl": -8076.48,
       "ret": -0.0808,
       "trades": 14
     },
@@ -56,8 +56,8 @@
     {
       "name": "harsimran",
       "label": "round 1 \u00b7 entrant",
-      "equity": 87871.73,
-      "pnl": -12128.27,
+      "equity": 87871.72,
+      "pnl": -12128.28,
       "ret": -0.1213,
       "trades": 340
     },
@@ -80,8 +80,8 @@
     {
       "name": "zaid",
       "label": "round 1 \u00b7 entrant",
-      "equity": 77849.85,
-      "pnl": -22150.15,
+      "equity": 77849.84,
+      "pnl": -22150.16,
       "ret": -0.2215,
       "trades": 224
     },
@@ -96,8 +96,8 @@
     {
       "name": "sumegh",
       "label": "round 1 \u00b7 entrant",
-      "equity": 67368.82,
-      "pnl": -32631.18,
+      "equity": 67368.81,
+      "pnl": -32631.19,
       "ret": -0.3263,
       "trades": 74
     }
